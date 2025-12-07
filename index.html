@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Grilled Baked Boiled - Authentic North Indian Restaurant in Ahmedabad">
+    <title>Grilled Baked Boiled | North Indian Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">🔥 Grilled Baked Boiled</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="reserve-dropdown">
+                <button class="nav-cta reserve-btn">Reserve Table ▼</button>
+                <div class="reserve-menu">
+                    <a href="https://www.zomato.com/ahmedabad/grilled-baked-boiled-restaurant-ambli/book"
+                        target="_blank" class="reserve-link zomato">
+                        <span class="reserve-icon">🍽️</span> Book on Zomato
+                    </a>
+                    <a href="https://www.swiggy.com/restaurants/grilled-baked-boiled-restaurant-ambli-road-bopal-ahmedabad-840369/dineout?is_retargeting=true&media_source=GoogleReserve&utm_campaign=GoogleMap&utm_source=GoogleReserve"
+                        target="_blank" class="reserve-link swiggy">
+                        <span class="reserve-icon">🧡</span> Book on Swiggy
+                    </a>
+                </div>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">★ 4.2 Rating • 465+ Reviews</div>
+            <h1>Experience the Art of <span class="highlight">North Indian</span> Cuisine</h1>
+            <p class="hero-subtitle">Where tradition meets perfection through grilling, baking, and boiling</p>
+            <div class="hero-cta">
+                <a href="#menu" class="btn btn-primary">Explore Menu</a>
+            </div>
+            <div class="hero-info">
+                <span>📍 Rajpath Rangoli Rd, Ambli</span>
+                <span>💰 ₹400 - ₹800</span>
+                <span>🕐 Open till 11 PM</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images">
+                    <div class="about-img-main">
+                        <div class="img-placeholder">🍽️</div>
+                    </div>
+                    <div class="experience-badge"><span class="exp-number">10+</span><span>Years</span></div>
+                </div>
+                <div class="about-content">
+                    <span class="section-label">Our Story</span>
+                    <h2>Crafting Authentic Flavors</h2>
+                    <p>At Grilled Baked Boiled, we believe in the magic of traditional North Indian cooking. Our journey
+                        began with a vision – to bring authentic tastes of Northern India to Ahmedabad.</p>
+                    <div class="about-features">
+                        <div class="feature"><span>🔥</span>
+                            <div>
+                                <h4>Live Tandoor</h4>
+                            </div>
+                        </div>
+                        <div class="feature"><span>🌿</span>
+                            <div>
+                                <h4>Fresh Ingredients</h4>
+                            </div>
+                        </div>
+                        <div class="feature"><span>👨‍🍳</span>
+                            <div>
+                                <h4>Expert Chefs</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="specialties">
+        <div class="container">
+            <div class="section-header"><span class="section-label">What We Do Best</span>
+                <h2>Our Three Pillars</h2>
+            </div>
+            <div class="specialties-grid">
+                <div class="specialty-card">
+                    <div class="specialty-icon">🔥</div>
+                    <h3>Grilled</h3>
+                    <p>Tandoori kebabs, perfectly charred delicacies</p>
+                </div>
+                <div class="specialty-card featured">
+                    <div class="specialty-icon">🥘</div>
+                    <h3>Baked</h3>
+                    <p>Golden naans to aromatic biryanis</p>
+                </div>
+                <div class="specialty-card">
+                    <div class="specialty-icon">♨️</div>
+                    <h3>Boiled</h3>
+                    <p>Rich curries simmered to perfection</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header"><span class="section-label">Culinary Excellence</span>
+                <h2>Our Signature Menu</h2>
+            </div>
+            <div class="menu-categories">
+                <button class="menu-tab active" data-cat="starters">Starters</button>
+                <button class="menu-tab" data-cat="mains">Main Course</button>
+                <button class="menu-tab" data-cat="breads">Breads</button>
+                <button class="menu-tab" data-cat="desserts">Desserts</button>
+            </div>
+            <div class="menu-grid" id="menuGrid"></div>
+        </div>
+    </section>
+
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-header"><span class="section-label">Testimonials</span>
+                <h2>What Our Guests Say</h2>
+            </div>
+            <div class="reviews-container">
+                <div class="review-card">
+                    <div class="review-rating">★★★★★</div>
+                    <p>"Best North Indian food in Ahmedabad! The butter chicken is divine."</p>
+                    <div class="review-author">
+                        <div class="author-avatar">R</div><span>Rahul Sharma</span>
+                    </div>
+                </div>
+                <div class="review-card featured">
+                    <div class="review-rating">★★★★★</div>
+                    <p>"Amazing food and service. The tandoori platter is a must-try!"</p>
+                    <div class="review-author">
+                        <div class="author-avatar">P</div><span>Priya Patel</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-rating">★★★★☆</div>
+                    <p>"Great food, friendly staff. The dal makhani is the creamiest ever!"</p>
+                    <div class="review-author">
+                        <div class="author-avatar">A</div><span>Amit Verma</span>
+                    </div>
+                </div>
+            </div>
+            <div class="reviews-stats">
+                <div class="stat"><span class="stat-number">4.2</span><span>Rating</span></div>
+                <div class="stat"><span class="stat-number">465+</span><span>Reviews</span></div>
+                <div class="stat"><span class="stat-number">188</span><span>Recommendations</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-label">Get in Touch</span>
+                    <h2>Visit Us Today</h2>
+                    <div class="contact-details">
+                        <div class="contact-item"><span>📍</span>
+                            <div>
+                                <h4>Address</h4>
+                                <p>Rajpath Rangoli Rd, Ambli, Ahmedabad, Gujarat 380058</p>
+                            </div>
+                        </div>
+                        <div class="contact-item"><span>📞</span>
+                            <div>
+                                <h4>Phone</h4>
+                                <p><a href="tel:09825005109">098250 05109</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item"><span>🕐</span>
+                            <div>
+                                <h4>Hours</h4>
+                                <p>12:00 PM - 11:00 PM</p>
+                            </div>
+                        </div>
+                        <div class="contact-item"><span>💰</span>
+                            <div>
+                                <h4>Price</h4>
+                                <p>₹400 - ₹800 per person</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://www.google.com/maps/place/Grilled+Baked+Boiled/@23.0359277,72.4843811,17z"
+                        target="_blank" class="btn btn-primary">📍 Get Directions</a>
+                </div>
+                <div class="contact-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3672!2d72.4843811!3d23.0359277!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e9b266c6379dd%3A0x38372f65f9bf135!2sGrilled%20Baked%20Boiled!5e0!3m2!1sen!2sin"
+                        width="100%" height="100%" style="border:0;" allowfullscreen loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand"><a href="#" class="logo">🔥 Grilled Baked Boiled</a>
+                    <p>Authentic North Indian flavors in Ahmedabad.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-hours">
+                    <h4>Hours</h4>
+                    <ul>
+                        <li>Mon - Sun</li>
+                        <li>12 PM - 11 PM</li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>📞 098250 05109</li>
+                        <li>📍 Ambli, Ahmedabad</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Grilled Baked Boiled. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
